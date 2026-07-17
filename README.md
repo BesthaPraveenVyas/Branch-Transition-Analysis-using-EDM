@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Branch Transition Analysis using Educational Data Mining
 
 
@@ -242,3 +243,6 @@ The system provides:
 
 This project is developed for academic purposes.
 
+=======
+# Branch-Transition-Analysis-using-EDM
+>>>>>>> c0cf57f763101429338fce2b5617e4983467d8f4
